@@ -1,0 +1,6 @@
+﻿"ZoneName","ZoneType","IsDsIntegrated","IsReverseLookupZone"
+"_msdcs.novatech.local","Primary","True","False"
+"0.in-addr.arpa","Primary","False","True"
+"127.in-addr.arpa","Primary","False","True"
+"255.in-addr.arpa","Primary","False","True"
+"novatech.local","Primary","True","False"

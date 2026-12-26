@@ -1,0 +1,13 @@
+﻿"Name","DistinguishedName","ProtectedFromAccidentalDeletion"
+"Domain Controllers","OU=Domain Controllers,DC=novatech,DC=local",
+"NOVATECH","OU=NOVATECH,DC=novatech,DC=local",
+"Direction","OU=Direction,OU=NOVATECH,DC=novatech,DC=local",
+"Informatique","OU=Informatique,OU=NOVATECH,DC=novatech,DC=local",
+"Ressources_Humaines","OU=Ressources_Humaines,OU=NOVATECH,DC=novatech,DC=local",
+"Finance","OU=Finance,OU=NOVATECH,DC=novatech,DC=local",
+"Commercial","OU=Commercial,OU=NOVATECH,DC=novatech,DC=local",
+"Production","OU=Production,OU=NOVATECH,DC=novatech,DC=local",
+"Utilisateurs","OU=Utilisateurs,OU=NOVATECH,DC=novatech,DC=local",
+"Groupes","OU=Groupes,OU=NOVATECH,DC=novatech,DC=local",
+"Ordinateurs","OU=Ordinateurs,OU=NOVATECH,DC=novatech,DC=local",
+"Serveurs","OU=Serveurs,OU=NOVATECH,DC=novatech,DC=local",

@@ -1,0 +1,497 @@
+﻿
+Diagnostic du serveur d'annuaire
+
+
+Exécution de l'installation initiale : 
+
+   Tentative de recherche de serveur associé...
+
+   * Vérification que l'ordinateur local DC01 est un serveur d'annuaire. 
+   Serveur associé : DC01
+
+   * Connexion au service d'annuaire sur le serveur DC01.
+
+   * Forêt AD identifiée. 
+   Collecting AD specific global data 
+   * Collecte des informations sur le site.
+
+   Calling ldap_search_init_page(hld,CN=Sites,CN=Configuration,DC=novatech,DC=local,LDAP_SCOPE_SUBTREE,(objectCategory=ntDSSiteSettings),.......
+   The previous call succeeded 
+   Iterating through the sites 
+   Looking at base site object: CN=NTDS Site Settings,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+   Getting ISTG and options for the site
+   * Identification de tous les serveurs.
+
+   Calling ldap_search_init_page(hld,CN=Sites,CN=Configuration,DC=novatech,DC=local,LDAP_SCOPE_SUBTREE,(objectClass=ntDSDsa),.......
+   The previous call succeeded....
+   The previous call succeeded
+   Iterating through the list of servers 
+   Getting information for the server CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local 
+   objectGuid obtained
+   InvocationID obtained
+   dnsHostname obtained
+   site info obtained
+   All the info for the server collected
+   * Identification de toutes les références croisées NC.
+
+   * 1 contrôleurs de domaine ont été trouvés. Test de 1 d'entre eux.
+
+   Collecte des informations initiales terminée.
+
+
+Exécution des tests initiaux nécessaires
+
+   
+   Test du serveur : Default-First-Site-Name\DC01
+
+      Démarrage du test : Connectivity
+
+         * Active Directory LDAP Services Check
+         Determining IP4 connectivity 
+         * Active Directory RPC Services Check
+         ......................... Le test Connectivity
+
+          de DC01 a réussi
+
+
+Exécution des tests principaux
+
+   
+   Test du serveur : Default-First-Site-Name\DC01
+
+      Démarrage du test : Advertising
+
+         The DC DC01 is advertising itself as a DC and having a DS.
+         The DC DC01 is advertising as an LDAP server
+         The DC DC01 is advertising as having a writeable directory
+         The DC DC01 is advertising as a Key Distribution Center
+         The DC DC01 is advertising as a time server
+         The DS DC01 is advertising as a GC.
+         ......................... Le test Advertising
+
+          de DC01 a réussi
+      Test omis à la demande de l'utilisateur : CheckSecurityError
+
+      Test omis à la demande de l'utilisateur : CutoffServers
+
+      Démarrage du test : FrsEvent
+
+         * Test du journal des événements du service de réplication de fichiers
+
+         Ignorez le test parce que le serveur exécute DFSR.
+
+         ......................... Le test FrsEvent
+
+          de DC01 a réussi
+      Démarrage du test : DFSREvent
+
+         The DFS Replication Event Log. 
+         Erreurs ou avertissements détectés au cours des dernières 24 heures
+
+         après le partage de SYSVOL. Des problèmes liés à l'échec de la
+
+         réplication SYSVOL peuvent provoquer des problèmes de Stratégie de
+
+         groupe. 
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x800008A4
+
+            Temps généré : 12/24/2026   05:39:34
+
+            Chaîne d'événement :
+
+            Le service Réplication DFS a détecté un arrêt imprévu sur le volume C:. Cela peut se produire si le service s'est terminé de façon anormale (en raison d'une coupure d'alimentation, par exemple) ou en cas d'erreur sur le volume. Le service a automatiquement lancé un processus de récupération. Le service va reconstruire la base de données s'il détermine qu'il ne peut pas récupérer les données de façon fiable. Aucune action utilisateur n'est requise. 
+
+             
+
+            Informations complémentaires : 
+
+            Volume : C: 
+
+            GUID : E53DE9BC-EEA1-49DD-994B-D361B1BA4347
+
+         ......................... Le test DFSREvent
+
+          de DC01 a réussi
+      Démarrage du test : SysVolCheck
+
+         * Test de préparation de SYSVOL pour le service de réplication de
+
+         fichiers 
+         SYSVOL du service de réplication de fichiers est prêt 
+         ......................... Le test SysVolCheck
+
+          de DC01 a réussi
+      Démarrage du test : KccEvent
+
+         * The KCC Event log test
+         Found no KCC errors in "Directory Service" Event log in the last 15 minutes.
+         ......................... Le test KccEvent
+
+          de DC01 a réussi
+      Démarrage du test : KnowsOfRoleHolders
+
+         Role Schema Owner = CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+         Role Domain Owner = CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+         Role PDC Owner = CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+         Role Rid Owner = CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+         Role Infrastructure Update Owner = CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+         ......................... Le test KnowsOfRoleHolders
+
+          de DC01 a réussi
+      Démarrage du test : MachineAccount
+
+         Checking machine account for DC DC01 on DC DC01.
+         * SPN found :LDAP/DC01.novatech.local/novatech.local
+         * SPN found :LDAP/DC01.novatech.local
+         * SPN found :LDAP/DC01
+         * SPN found :LDAP/DC01.novatech.local/NOVATECH
+         * SPN found :LDAP/7e4b3b4d-2128-411c-81fc-de71344d9e9e._msdcs.novatech.local
+         * SPN found :E3514235-4B06-11D1-AB04-00C04FC2DCD2/7e4b3b4d-2128-411c-81fc-de71344d9e9e/novatech.local
+         * SPN found :HOST/DC01.novatech.local/novatech.local
+         * SPN found :HOST/DC01.novatech.local
+         * SPN found :HOST/DC01
+         * SPN found :HOST/DC01.novatech.local/NOVATECH
+         * SPN found :GC/DC01.novatech.local/novatech.local
+         ......................... Le test MachineAccount
+
+          de DC01 a réussi
+      Démarrage du test : NCSecDesc
+
+         * Security Permissions check for all NC's on DC DC01.
+         * Contrôle des autorisations de sécurité pour
+
+           DC=ForestDnsZones,DC=novatech,DC=local
+            (NDNC,Version 3)
+         * Contrôle des autorisations de sécurité pour
+
+           DC=DomainDnsZones,DC=novatech,DC=local
+            (NDNC,Version 3)
+         * Contrôle des autorisations de sécurité pour
+
+           CN=Schema,CN=Configuration,DC=novatech,DC=local
+            (Schema,Version 3)
+         * Contrôle des autorisations de sécurité pour
+
+           CN=Configuration,DC=novatech,DC=local
+            (Configuration,Version 3)
+         * Contrôle des autorisations de sécurité pour
+
+           DC=novatech,DC=local
+            (Domain,Version 3)
+         ......................... Le test NCSecDesc
+
+          de DC01 a réussi
+      Démarrage du test : NetLogons
+
+         * Network Logons Privileges Check
+         Verified share \\DC01\netlogon
+         Verified share \\DC01\sysvol
+         ......................... Le test NetLogons
+
+          de DC01 a réussi
+      Démarrage du test : ObjectsReplicated
+
+         DC01 is in domain DC=novatech,DC=local
+         Checking for CN=DC01,OU=Domain Controllers,DC=novatech,DC=local in domain DC=novatech,DC=local on 1 servers
+            Object is up-to-date on all servers.
+         Checking for CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local in domain CN=Configuration,DC=novatech,DC=local on 1 servers
+            Object is up-to-date on all servers.
+         ......................... Le test ObjectsReplicated
+
+          de DC01 a réussi
+      Test omis à la demande de l'utilisateur : OutboundSecureChannels
+
+      Démarrage du test : Replications
+
+         * Replications Check
+         * Replication Latency Check
+         ......................... Le test Replications
+
+          de DC01 a réussi
+      Démarrage du test : RidManager
+
+         * Available RID Pool for the Domain is 1600 to 1073741823
+         * DC01.novatech.local is the RID Master
+         * DsBind with RID Master was successful
+         * rIDAllocationPool is 1100 to 1599
+         * rIDPreviousAllocationPool is 1100 to 1599
+         * rIDNextRID: 1223
+         ......................... Le test RidManager
+
+          de DC01 a réussi
+      Démarrage du test : Services
+
+         * Checking Service: EventSystem
+         * Checking Service: RpcSs
+         * Checking Service: NTDS
+         * Checking Service: DnsCache
+         * Checking Service: DFSR
+         * Checking Service: IsmServ
+         * Checking Service: kdc
+         * Checking Service: SamSs
+         * Checking Service: LanmanServer
+         * Checking Service: LanmanWorkstation
+         * Checking Service: w32time
+         * Checking Service: NETLOGON
+         ......................... Le test Services
+
+          de DC01 a réussi
+      Démarrage du test : SystemLog
+
+         * The System Event log test
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x000003F6
+
+            Temps généré : 12/24/2026   08:59:04
+
+            Chaîne d'événement :
+
+            La résolution du nom settings-win.data.microsoft.com a expiré lorsqu'aucun des serveurs DNS configurés n'a répondu.
+
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x000003F6
+
+            Temps généré : 12/24/2026   09:14:23
+
+            Chaîne d'événement :
+
+            La résolution du nom settings-win.data.microsoft.com a expiré lorsqu'aucun des serveurs DNS configurés n'a répondu.
+
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x000003F6
+
+            Temps généré : 12/24/2026   09:24:01
+
+            Chaîne d'événement :
+
+            La résolution du nom _ldap._tcp.dc._msdcs.novatech.local. a expiré lorsqu'aucun des serveurs DNS configurés n'a répondu.
+
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x000003F6
+
+            Temps généré : 12/24/2026   09:24:02
+
+            Chaîne d'événement :
+
+            La résolution du nom _ldap._tcp.dc._msdcs.novatech.local. a expiré lorsqu'aucun des serveurs DNS configurés n'a répondu.
+
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x000727AA
+
+            Temps généré : 12/24/2026   09:24:23
+
+            Chaîne d'événement :
+
+            Le service WinRM n'a pas réussi à créer les SPN suivants : WSMAN/DC01.novatech.local ; WSMAN/DC01. 
+
+            
+
+             Données supplémentaires 
+
+             L'erreur reçue était 1355 : %%1355.
+
+            
+
+             Action de l'utilisateur 
+
+             Les SPN peuvent être créés par un administrateur à l'aide de l'utilitaire setspn.exe.
+
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x0000000C
+
+            Temps généré : 12/24/2026   09:24:40
+
+            Chaîne d'événement :
+
+            Fournisseur de temps NtpClient : cet ordinateur est configuré pour utiliser la hiérarchie du domaine pour déterminer sa source de temps, mais il s'agit de l'émulateur du contrôleur principal du domaine Active Directory à la racine de la forêt et il n'existe donc pas d'ordinateur à utiliser au-dessus dans la hiérarchie du domaine en tant que source de temps. Il est recommandé de con- figurer un service de temps fiable dans le domaine racine ou de configurer manuellement le contrôleur principal de domaine Active Directory pour une synchronisation avec une source de temps externe. Dans le cas contraire, l'ordinateur fonctionne en tant que source de temps d'autorité dans la hiérarchie du domaine. Si une source externe de temps n'est pas configurée ni utilisée pour cet ordinateur, vous pouvez choisir de désactiver NtpClient.
+
+         Un événement d'avertissement s'est produit. ID de l'événement :
+
+         0x00002720
+
+            Temps généré : 12/24/2026   09:25:47
+
+            Chaîne d'événement :
+
+            Les paramètres d'autorisation propres à l'application n'accordent pas l'autorisation Local Exécution pour l'application serveur COM avec le CLSID 
+
+            {21B896BF-008D-4D01-A27B-26061B960DD7}
+
+             et l'APPID 
+
+            {03E09F3B-DCE4-44FE-A9CF-82D050827E1C}
+
+             au SID NOVATECH\Administrateur de l'utilisateur (S-1-5-21-4226657749-1016755600-3590024207-500) depuis l'adresse LocalHost (avec LRPC) s'exécutant dans le SID Non disponible du conteneur d'applications (Non disponible). Cette autorisation de sécurité peut être modifiée à l'aide de l'outil d'administration Services de composants.
+
+         Un événement d'erreur s'est produit. ID de l'événement : 0x0000272C
+
+            Temps généré : 12/24/2026   09:43:53
+
+            Chaîne d'événement :
+
+            DCOM n'a pas pu communiquer avec l'ordinateur fec0:0:0:ffff::1 à l'aide des protocoles configurés ; demande du PID      7ac (C:\Windows\system32\dcdiag.exe), tout en activant le CLSID {8BC3F05E-D86B-11D0-A075-00C04FB68820}.
+
+         Un événement d'erreur s'est produit. ID de l'événement : 0x0000272C
+
+            Temps généré : 12/24/2026   09:43:54
+
+            Chaîne d'événement :
+
+            DCOM n'a pas pu communiquer avec l'ordinateur fec0:0:0:ffff::2 à l'aide des protocoles configurés ; demande du PID      7ac (C:\Windows\system32\dcdiag.exe), tout en activant le CLSID {8BC3F05E-D86B-11D0-A075-00C04FB68820}.
+
+         Un événement d'erreur s'est produit. ID de l'événement : 0x0000272C
+
+            Temps généré : 12/24/2026   09:43:55
+
+            Chaîne d'événement :
+
+            DCOM n'a pas pu communiquer avec l'ordinateur fec0:0:0:ffff::3 à l'aide des protocoles configurés ; demande du PID      7ac (C:\Windows\system32\dcdiag.exe), tout en activant le CLSID {8BC3F05E-D86B-11D0-A075-00C04FB68820}.
+
+         ......................... Le test SystemLog
+
+          de DC01 a échoué
+      Test omis à la demande de l'utilisateur : Topology
+
+      Test omis à la demande de l'utilisateur : VerifyEnterpriseReferences
+
+      Démarrage du test : VerifyReferences
+
+         La référence de l'objet système (serverReference)
+
+         CN=DC01,OU=Domain Controllers,DC=novatech,DC=local et le lien
+
+         secondaire sur
+
+         CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+
+         sont corrects. 
+         La référence de l'objet système (serverReferenceBL)
+
+         CN=DC01,CN=Topology,CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,DC=novatech,DC=local
+
+         et le lien secondaire sur
+
+         CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+
+         sont corrects. 
+         La référence de l'objet système (msDFSR-ComputerReferenceBL)
+
+         CN=DC01,CN=Topology,CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,DC=novatech,DC=local
+
+         et le lien secondaire sur
+
+         CN=DC01,OU=Domain Controllers,DC=novatech,DC=local sont corrects. 
+         ......................... Le test VerifyReferences
+
+          de DC01 a réussi
+      Test omis à la demande de l'utilisateur : VerifyReplicas
+
+   
+      Test omis à la demande de l'utilisateur : DNS
+
+      Test omis à la demande de l'utilisateur : DNS
+
+   
+   Exécution de tests de partitions sur ForestDnsZones
+
+      Démarrage du test : CheckSDRefDom
+
+         ......................... Le test CheckSDRefDom
+
+          de ForestDnsZones a réussi
+      Démarrage du test : CrossRefValidation
+
+         ......................... Le test CrossRefValidation
+
+          de ForestDnsZones a réussi
+   
+   Exécution de tests de partitions sur DomainDnsZones
+
+      Démarrage du test : CheckSDRefDom
+
+         ......................... Le test CheckSDRefDom
+
+          de DomainDnsZones a réussi
+      Démarrage du test : CrossRefValidation
+
+         ......................... Le test CrossRefValidation
+
+          de DomainDnsZones a réussi
+   
+   Exécution de tests de partitions sur Schema
+
+      Démarrage du test : CheckSDRefDom
+
+         ......................... Le test CheckSDRefDom
+
+          de Schema a réussi
+      Démarrage du test : CrossRefValidation
+
+         ......................... Le test CrossRefValidation
+
+          de Schema a réussi
+   
+   Exécution de tests de partitions sur Configuration
+
+      Démarrage du test : CheckSDRefDom
+
+         ......................... Le test CheckSDRefDom
+
+          de Configuration a réussi
+      Démarrage du test : CrossRefValidation
+
+         ......................... Le test CrossRefValidation
+
+          de Configuration a réussi
+   
+   Exécution de tests de partitions sur novatech
+
+      Démarrage du test : CheckSDRefDom
+
+         ......................... Le test CheckSDRefDom
+
+          de novatech a réussi
+      Démarrage du test : CrossRefValidation
+
+         ......................... Le test CrossRefValidation
+
+          de novatech a réussi
+   
+   Exécution de tests d'entreprise sur novatech.local
+
+      Test omis à la demande de l'utilisateur : DNS
+
+      Test omis à la demande de l'utilisateur : DNS
+
+      Démarrage du test : LocatorCheck
+
+         Nom du catalogue global : \\DC01.novatech.local
+
+         Locator Flags: 0xe003f3fd
+         PDC Name: \\DC01.novatech.local
+         Locator Flags: 0xe003f3fd
+         Time Server Name: \\DC01.novatech.local
+         Locator Flags: 0xe003f3fd
+         Preferred Time Server Name: \\DC01.novatech.local
+         Locator Flags: 0xe003f3fd
+         KDC Name: \\DC01.novatech.local
+         Locator Flags: 0xe003f3fd
+         ......................... Le test LocatorCheck
+
+          de novatech.local a réussi
+      Démarrage du test : Intersite
+
+         Le site Default-First-Site-Name sera ignoré. Ce site est hors de
+
+         l'étendue fournie par les arguments de ligne de commande disponibles. 
+         ......................... Le test Intersite
+
+          de novatech.local a réussi

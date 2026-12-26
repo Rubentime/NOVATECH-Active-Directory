@@ -1,0 +1,3 @@
+﻿"Name","OperatingSystem","Enabled","DistinguishedName"
+"DC01","Windows Server 2022 Standard Evaluation","True","CN=DC01,OU=Domain Controllers,DC=novatech,DC=local"
+"CLIENT01","Windows 11 Professionnel","True","CN=CLIENT01,OU=Ordinateurs,OU=NOVATECH,DC=novatech,DC=local"

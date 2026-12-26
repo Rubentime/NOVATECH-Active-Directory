@@ -1,0 +1,322 @@
+﻿
+Diagnostic du serveur d'annuaire
+
+
+Exécution de l'installation initiale : 
+
+   Tentative de recherche de serveur associé...
+
+   * Vérification que l'ordinateur local DC01 est un serveur d'annuaire. 
+   Serveur associé : DC01
+
+   * Connexion au service d'annuaire sur le serveur DC01.
+
+   * Forêt AD identifiée. 
+   Collecting AD specific global data 
+   * Collecte des informations sur le site.
+
+   Calling ldap_search_init_page(hld,CN=Sites,CN=Configuration,DC=novatech,DC=local,LDAP_SCOPE_SUBTREE,(objectCategory=ntDSSiteSettings),.......
+   The previous call succeeded 
+   Iterating through the sites 
+   Looking at base site object: CN=NTDS Site Settings,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local
+   Getting ISTG and options for the site
+   * Identification de tous les serveurs.
+
+   Calling ldap_search_init_page(hld,CN=Sites,CN=Configuration,DC=novatech,DC=local,LDAP_SCOPE_SUBTREE,(objectClass=ntDSDsa),.......
+   The previous call succeeded....
+   The previous call succeeded
+   Iterating through the list of servers 
+   Getting information for the server CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=novatech,DC=local 
+   objectGuid obtained
+   InvocationID obtained
+   dnsHostname obtained
+   site info obtained
+   All the info for the server collected
+   * Identification de toutes les références croisées NC.
+
+   * 1 contrôleurs de domaine ont été trouvés. Test de 1 d'entre eux.
+
+   Collecte des informations initiales terminée.
+
+
+Exécution des tests initiaux nécessaires
+
+   
+   Test du serveur : Default-First-Site-Name\DC01
+
+      Démarrage du test : Connectivity
+
+         * Active Directory LDAP Services Check
+         Determining IP4 connectivity 
+         * Active Directory RPC Services Check
+         ......................... Le test Connectivity
+
+          de DC01 a réussi
+
+
+Exécution des tests principaux
+
+   
+   Test du serveur : Default-First-Site-Name\DC01
+
+      Test omis à la demande de l'utilisateur : Advertising
+
+      Test omis à la demande de l'utilisateur : CheckSecurityError
+
+      Test omis à la demande de l'utilisateur : CutoffServers
+
+      Test omis à la demande de l'utilisateur : FrsEvent
+
+      Test omis à la demande de l'utilisateur : DFSREvent
+
+      Test omis à la demande de l'utilisateur : SysVolCheck
+
+      Test omis à la demande de l'utilisateur : KccEvent
+
+      Test omis à la demande de l'utilisateur : KnowsOfRoleHolders
+
+      Test omis à la demande de l'utilisateur : MachineAccount
+
+      Test omis à la demande de l'utilisateur : NCSecDesc
+
+      Test omis à la demande de l'utilisateur : NetLogons
+
+      Test omis à la demande de l'utilisateur : ObjectsReplicated
+
+      Test omis à la demande de l'utilisateur : OutboundSecureChannels
+
+      Test omis à la demande de l'utilisateur : Replications
+
+      Test omis à la demande de l'utilisateur : RidManager
+
+      Test omis à la demande de l'utilisateur : Services
+
+      Test omis à la demande de l'utilisateur : SystemLog
+
+      Test omis à la demande de l'utilisateur : Topology
+
+      Test omis à la demande de l'utilisateur : VerifyEnterpriseReferences
+
+      Test omis à la demande de l'utilisateur : VerifyReferences
+
+      Test omis à la demande de l'utilisateur : VerifyReplicas
+
+   
+      Démarrage du test : DNS
+
+         
+
+         Les tests DNS sont en cours d'exécution et ne sont pas arrêtés.
+
+         Veuillez patienter quelques minutes...
+
+         See DNS test in enterprise tests section for results
+         ......................... Le test DNS
+
+          de DC01 a réussi
+   
+   Exécution de tests de partitions sur ForestDnsZones
+
+      Test omis à la demande de l'utilisateur : CheckSDRefDom
+
+      Test omis à la demande de l'utilisateur : CrossRefValidation
+
+   
+   Exécution de tests de partitions sur DomainDnsZones
+
+      Test omis à la demande de l'utilisateur : CheckSDRefDom
+
+      Test omis à la demande de l'utilisateur : CrossRefValidation
+
+   
+   Exécution de tests de partitions sur Schema
+
+      Test omis à la demande de l'utilisateur : CheckSDRefDom
+
+      Test omis à la demande de l'utilisateur : CrossRefValidation
+
+   
+   Exécution de tests de partitions sur Configuration
+
+      Test omis à la demande de l'utilisateur : CheckSDRefDom
+
+      Test omis à la demande de l'utilisateur : CrossRefValidation
+
+   
+   Exécution de tests de partitions sur novatech
+
+      Test omis à la demande de l'utilisateur : CheckSDRefDom
+
+      Test omis à la demande de l'utilisateur : CrossRefValidation
+
+   
+   Exécution de tests d'entreprise sur novatech.local
+
+      Démarrage du test : DNS
+
+         Résultats des tests des contrôleurs de domaine : 
+
+            
+            Contrôleur de domaine : DC01.novatech.local
+
+            Domaine : novatech.local
+
+            
+
+                  
+               TEST: Authentication (Auth)
+                  Test d'authentification : terminé
+                  
+               TEST: Basic (Basc)
+                  Le système d'exploitation
+
+                  Microsoft Windows Server 2022 Standard Evaluation (Service Pack level: 0.0)
+
+                  est pris en charge
+
+                  Le service NETLOGON est en cours d'exécution
+
+                  Le service kdc est en cours d'exécution
+
+                  Le service DNSCACHE est en cours d'exécution
+
+                  Le service DNS est en cours d'exécution
+
+                  Le contrôleur de domaine est un serveur DNS
+
+                  Informations sur les cartes réseau :
+
+                  Carte [00000001] Intel(R) 82574L Gigabit Network Connection :
+
+                     MAC address is 00:0C:29:13:EE:1D
+                     Adresse IP statique 
+                     IP address: 192.168.125.10, fe80::9534:c12b:a7b0:8678
+                     Serveurs DNS :
+
+                        127.0.0.1 (dc01.novatech.local.) [Valid]
+                  The A host record(s) for this DC was found
+                  The SOA record for the Active Directory zone was found
+                  The Active Directory zone on this DC/DNS server was found primary
+                  Root zone on this DC/DNS server was not found
+                  
+               TEST: Forwarders/Root hints (Forw)
+                  Recursion is enabled
+                  Forwarders Information: 
+                     fec0:0:0:ffff::1 (<name unavailable>) [Valid] 
+                     fec0:0:0:ffff::2 (<name unavailable>) [Valid] 
+                     fec0:0:0:ffff::3 (<name unavailable>) [Valid] 
+                  
+               TEST: Delegations (Del)
+                  Delegation information for the zone: novatech.local.
+                     Delegated domain name: _msdcs.novatech.local.
+                        DNS server: dc01.novatech.local. IP:192.168.125.10 [Valid]
+                  
+               TEST: Dynamic update (Dyn)
+                  Test record dcdiag-test-record added successfully in zone novatech.local
+                  Test record dcdiag-test-record deleted successfully in zone novatech.local
+                  
+               TEST: Records registration (RReg)
+                  Carte réseau
+
+                  [00000001] Intel(R) 82574L Gigabit Network Connection :
+
+                     Matching CNAME record found at DNS server 192.168.125.10:
+                     7e4b3b4d-2128-411c-81fc-de71344d9e9e._msdcs.novatech.local
+
+                     Matching A record found at DNS server 192.168.125.10:
+                     DC01.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.60ab9886-3b5c-4d55-8755-604195aaa79c.domains._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _kerberos._tcp.dc._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.dc._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _kerberos._tcp.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _kerberos._udp.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _kpasswd._tcp.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.Default-First-Site-Name._sites.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _kerberos._tcp.Default-First-Site-Name._sites.dc._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.Default-First-Site-Name._sites.dc._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _kerberos._tcp.Default-First-Site-Name._sites.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.gc._msdcs.novatech.local
+
+                     Matching A record found at DNS server 192.168.125.10:
+                     gc._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _gc._tcp.Default-First-Site-Name._sites.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.Default-First-Site-Name._sites.gc._msdcs.novatech.local
+
+                     Matching  SRV record found at DNS server 192.168.125.10:
+                     _ldap._tcp.pdc._msdcs.novatech.local
+
+         
+         Résumé des résultats des tests pour les serveurs DNS utilisés par les
+
+         contrôleurs de domaine ci-dessus :
+
+         
+
+            Serveur DNS : 192.168.125.10 (dc01.novatech.local.)
+
+               Réussite de tous les tests sur ce serveur DNS
+
+               Name resolution is functional._ldap._tcp SRV record for the forest root domain is registered 
+               DNS delegation for the domain  _msdcs.novatech.local. is operational on IP 192.168.125.10
+
+               
+            Serveur DNS : fec0:0:0:ffff::1 (<name unavailable>)
+
+               Réussite de tous les tests sur ce serveur DNS
+
+               
+            Serveur DNS : fec0:0:0:ffff::2 (<name unavailable>)
+
+               Réussite de tous les tests sur ce serveur DNS
+
+               
+            Serveur DNS : fec0:0:0:ffff::3 (<name unavailable>)
+
+               Réussite de tous les tests sur ce serveur DNS
+
+               
+         Résumé des résultats des tests DNS :
+
+         
+                                            Auth Basc Forw Del  Dyn  RReg Ext
+            _________________________________________________________________
+            Domaine : novatech.local
+
+               DC01                         PASS PASS PASS PASS PASS PASS n/a  
+         
+         ......................... Le test DNS
+
+          de novatech.local a réussi
+      Test omis à la demande de l'utilisateur : LocatorCheck
+
+      Test omis à la demande de l'utilisateur : Intersite
+

@@ -1,0 +1,130 @@
+﻿Stratégie d'audit système
+
+Catégorie/Sous-catégorie                  Paramètre
+Système
+  Extension système de sécurité           Pas d'audit
+
+  Intégrité du système                    Pas d'audit
+
+  Pilote IPSEC                            Pas d'audit
+
+  Autres événements système               Pas d'audit
+
+  Modification de l'état de la sécurité   Pas d'audit
+
+Ouverture/Fermeture de session
+  Ouvrir la session                       Succès et échec
+
+  Fermer la session                       Réussite
+
+  Verrouillage du compte                  Échec
+
+  Mode principal IPsec                    Pas d'audit
+
+  Mode rapide IPsec                       Pas d'audit
+
+  Mode étendu IPsec                       Pas d'audit
+
+  Ouverture de session spéciale           Réussite
+
+  Autres événements d'ouverture/fermeture de sessionPas d'audit
+
+  Serveur NPS                             Pas d'audit
+
+  Revendications utilisateur/de périphériquePas d'audit
+
+  Appartenance à un groupe                Pas d'audit
+
+Accès aux objets
+  Système de fichiers                     Pas d'audit
+
+  Registre                                Pas d'audit
+
+  Objet de noyau                          Pas d'audit
+
+  SAM                                     Pas d'audit
+
+  Services de certification               Pas d'audit
+
+  Généré par application                  Pas d'audit
+
+  Manipulation de handle                  Pas d'audit
+
+  Partage de fichiers                     Pas d'audit
+
+  Rejet de paquet par la plateforme de filtragePas d'audit
+
+  Connexion de la plateforme de filtrage  Pas d'audit
+
+  Autres événements d'accès à l'objet     Pas d'audit
+
+  Partage de fichiers détaillé            Pas d'audit
+
+  Stockage amovible                       Pas d'audit
+
+  Stratégie centralisée intermédiaire     Pas d'audit
+
+Utilisation de privilège
+  Utilisation de privilèges non sensibles Pas d'audit
+
+  Autres événements d'utilisation de privilègesPas d'audit
+
+  Utilisation de privilèges sensibles     Pas d'audit
+
+Suivi détaillé
+  Création du processus                   Pas d'audit
+
+  Fin du processus                        Pas d'audit
+
+  Activité DPAPI                          Pas d'audit
+
+  Événements RPC                          Pas d'audit
+
+  Événements Plug-and-Play                Pas d'audit
+
+  Événements de jeton ajustés à droite    Pas d'audit
+
+Changement de stratégie
+  Modification de la stratégie d'audit    Succès et échec
+
+  Modification de la stratégie d'authentificationPas d'audit
+
+  Modification de la stratégie d'autorisationPas d'audit
+
+  Modification de la stratégie de niveau règle MPSSVCPas d'audit
+
+  Modification de la stratégie de plateforme de filtragePas d'audit
+
+  Autres événements de modification de stratégiePas d'audit
+
+Gestion des comptes
+  Gestion des comptes d'ordinateur        Pas d'audit
+
+  Gestion des groupes de sécurité         Succès et échec
+
+  Gestion des groupes de distribution     Pas d'audit
+
+  Gestion des groupes d'applications      Pas d'audit
+
+  Autres événements de gestion des comptesPas d'audit
+
+  Gestion des comptes d'utilisateur       Succès et échec
+
+Accès DS
+  Accès au service d'annuaire             Pas d'audit
+
+  Modification du service d'annuaire      Réussite
+
+  Réplication du service d'annuaire       Pas d'audit
+
+  Réplication du service d'annuaire détailléPas d'audit
+
+Connexion de compte
+  Opérations de ticket du service KerberosSuccès et échec
+
+  Autres événements d'ouverture de sessionPas d'audit
+
+  Service d'authentification Kerberos     Succès et échec
+
+  Validation des informations d'identificationSuccès et échec
+

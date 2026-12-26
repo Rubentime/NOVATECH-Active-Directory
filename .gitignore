@@ -1,0 +1,43 @@
+# VMware
+*.vmdk
+*.vmem
+*.vmsn
+*.vmss
+*.vmx
+*.nvram
+*.lck
+
+# Images système et sauvegardes
+*.iso
+*.vhd
+*.vhdx
+*.bak
+Backups/
+WindowsImageBackup/
+
+# Journaux Windows bruts
+*.evtx
+
+# Données sensibles
+*.key
+*.pem
+*.pfx
+*.kdbx
+*.cred
+.env
+.env.*
+secrets/
+credentials/
+
+# Base Active Directory
+ntds.dit
+
+# Fichiers temporaires
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

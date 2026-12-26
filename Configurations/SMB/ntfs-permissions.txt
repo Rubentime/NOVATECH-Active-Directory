@@ -1,0 +1,81 @@
+﻿C:\Shares AUTORITE NT\Système:(I)(OI)(CI)(F)
+          BUILTIN\Administrateurs:(I)(OI)(CI)(F)
+          BUILTIN\Utilisateurs:(I)(OI)(CI)(RX)
+          BUILTIN\Utilisateurs:(I)(CI)(AD)
+          BUILTIN\Utilisateurs:(I)(CI)(WD)
+          CREATEUR PROPRIETAIRE:(I)(OI)(CI)(IO)(F)
+
+C:\Shares\Commercial NOVATECH\DL_Commercial_RO:(OI)(CI)(RX)
+                     NOVATECH\DL_Commercial_RW:(OI)(CI)(M)
+                     BUILTIN\Administrateurs:(OI)(CI)(F)
+                     AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\Commun NOVATECH\DL_Commun_RW:(OI)(CI)(M)
+                 BUILTIN\Administrateurs:(OI)(CI)(F)
+                 AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\Direction NOVATECH\DL_Direction_RO:(OI)(CI)(RX)
+                    NOVATECH\DL_Direction_RW:(OI)(CI)(M)
+                    BUILTIN\Administrateurs:(OI)(CI)(F)
+                    AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\Finance NOVATECH\DL_Finance_RO:(OI)(CI)(RX)
+                  NOVATECH\DL_Finance_RW:(OI)(CI)(M)
+                  BUILTIN\Administrateurs:(OI)(CI)(F)
+                  AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\Informatique NOVATECH\DL_Informatique_RO:(OI)(CI)(RX)
+                       NOVATECH\DL_Informatique_RW:(OI)(CI)(M)
+                       BUILTIN\Administrateurs:(OI)(CI)(F)
+                       AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\Production NOVATECH\DL_Production_RO:(OI)(CI)(RX)
+                     NOVATECH\DL_Production_RW:(OI)(CI)(M)
+                     BUILTIN\Administrateurs:(OI)(CI)(F)
+                     AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\RH NOVATECH\DL_RH_RO:(OI)(CI)(RX)
+             NOVATECH\DL_RH_RW:(OI)(CI)(M)
+             BUILTIN\Administrateurs:(OI)(CI)(F)
+             AUTORITE NT\Système:(OI)(CI)(F)
+
+C:\Shares\Commercial\Document-Interne.txt NOVATECH\DL_Commercial_RO:(I)(RX)
+                                          NOVATECH\DL_Commercial_RW:(I)(M)
+                                          BUILTIN\Administrateurs:(I)(F)
+                                          AUTORITE NT\Système:(I)(F)
+
+C:\Shares\Commun\Bienvenue.txt NOVATECH\DL_Commun_RW:(I)(M)
+                               BUILTIN\Administrateurs:(I)(F)
+                               AUTORITE NT\Système:(I)(F)
+
+C:\Shares\Direction\Document-Interne.txt NOVATECH\DL_Direction_RO:(I)(RX)
+                                         NOVATECH\DL_Direction_RW:(I)(M)
+                                         BUILTIN\Administrateurs:(I)(F)
+                                         AUTORITE NT\Système:(I)(F)
+
+C:\Shares\Finance\Document-Interne.txt NOVATECH\DL_Finance_RO:(I)(RX)
+                                       NOVATECH\DL_Finance_RW:(I)(M)
+                                       BUILTIN\Administrateurs:(I)(F)
+                                       AUTORITE NT\Système:(I)(F)
+
+C:\Shares\Finance\ficjier.txt NOVATECH\DL_Finance_RO:(I)(RX)
+                              NOVATECH\DL_Finance_RW:(I)(M)
+                              BUILTIN\Administrateurs:(I)(F)
+                              AUTORITE NT\Système:(I)(F)
+
+C:\Shares\Informatique\Document-Interne.txt NOVATECH\DL_Informatique_RO:(I)(RX)
+                                            NOVATECH\DL_Informatique_RW:(I)(M)
+                                            BUILTIN\Administrateurs:(I)(F)
+                                            AUTORITE NT\Système:(I)(F)
+
+C:\Shares\Production\Document-Interne.txt NOVATECH\DL_Production_RO:(I)(RX)
+                                          NOVATECH\DL_Production_RW:(I)(M)
+                                          BUILTIN\Administrateurs:(I)(F)
+                                          AUTORITE NT\Système:(I)(F)
+
+C:\Shares\RH\Document-Interne.txt NOVATECH\DL_RH_RO:(I)(RX)
+                                  NOVATECH\DL_RH_RW:(I)(M)
+                                  BUILTIN\Administrateurs:(I)(F)
+                                  AUTORITE NT\Système:(I)(F)
+
+16 fichiers correctement traités ; échec du traitement de 0 fichiers
